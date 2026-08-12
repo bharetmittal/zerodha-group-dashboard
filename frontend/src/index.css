@@ -1,0 +1,387 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f1115;
+  color: #e6e6e6;
+}
+
+.center {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #161a22;
+  border-bottom: 1px solid #262b36;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #cfd3dc;
+  text-decoration: none;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #cfd3dc;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: #161a22;
+  border: 1px solid #262b36;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+}
+
+.login-card {
+  min-width: 320px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: #aab0bd;
+}
+
+input {
+  background: #0f1115;
+  border: 1px solid #2c3140;
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #e6e6e6;
+}
+
+button {
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #ef4444;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #262b36;
+  font-size: 14px;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.badge.valid {
+  background: #14532d;
+  color: #86efac;
+}
+
+.badge.expired {
+  background: #713f12;
+  color: #fde68a;
+}
+
+.badge.missing {
+  background: #450a0a;
+  color: #fca5a5;
+}
+
+.positive {
+  color: #4ade80;
+}
+
+.negative {
+  color: #f87171;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: #161a22;
+  border: 1px solid #262b36;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #aab0bd;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.mono {
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+}
+
+.hint {
+  color: #aab0bd;
+  font-size: 13px;
+  max-width: 700px;
+}
+
+.banner {
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.banner.success {
+  background: #14532d;
+  color: #86efac;
+}
+
+.banner.error {
+  background: #450a0a;
+  color: #fca5a5;
+}
+
+.error {
+  color: #f87171;
+  font-size: 14px;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background: #1c2029;
+}
+
+.badge.dma-up {
+  background: #14532d;
+  color: #86efac;
+}
+
+.badge.dma-down {
+  background: #450a0a;
+  color: #fca5a5;
+}
+
+.chart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.chart-panel {
+  background: #161a22;
+  border: 1px solid #262b36;
+  border-radius: 10px;
+  padding: 16px;
+  width: min(900px, 92vw);
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+/* `label` is flex-column by default (label above input); checkboxes read
+   better as a single row with the box before the text. */
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-label input {
+  width: auto;
+}
+
+.ratios-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 0 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #262b36;
+  font-size: 14px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.filter-bar select {
+  background: #0f1115;
+  border: 1px solid #2c3140;
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: #e6e6e6;
+}
+
+.sector-group {
+  margin-bottom: 12px;
+  border: 1px solid #262b36;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sector-header {
+  display: grid;
+  grid-template-columns: 20px 1fr auto auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 10px 14px;
+  background: #161a22;
+  cursor: pointer;
+}
+
+.sector-header:hover {
+  background: #1c2029;
+}
+
+.sector-toggle {
+  color: #aab0bd;
+}
+
+.sector-name {
+  font-weight: 600;
+}
+
+.sector-group .table {
+  margin: 0;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.news-item {
+  max-width: none;
+}
+
+.news-item-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.news-subject {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.news-description {
+  font-size: 14px;
+  color: #cfd3dc;
+  margin-bottom: 8px;
+}
+
+.ai-summary-card {
+  max-width: none;
+  border-left: 3px solid #a78bfa;
+  margin-bottom: 20px;
+}
+
+.ai-summary-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ai-badge {
+  background: #4c1d95;
+  color: #ddd6fe;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.ai-summary-text {
+  font-size: 14px;
+  color: #e6e6e6;
+  white-space: pre-line;
+  line-height: 1.5;
+}

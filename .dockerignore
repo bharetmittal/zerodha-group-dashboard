@@ -1,0 +1,15 @@
+# Keeps the build context small -- matters most on a low-RAM NAS, where a
+# multi-hundred-MB context (venv + node_modules) is enough to make the
+# frontend build stage struggle.
+.git
+.venv
+backend/.venv
+backend/data
+backend/__pycache__
+backend/**/__pycache__
+backend/.pytest_cache
+frontend/node_modules
+frontend/dist
+**/.DS_Store
+*.tar.gz
+app.db.backup
